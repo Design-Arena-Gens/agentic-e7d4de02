@@ -1,0 +1,60 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark light;
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-ganga-dusk text-ganga-mist font-body antialiased;
+}
+
+a {
+  @apply text-ganga-gold transition-colors;
+}
+
+a:hover {
+  @apply text-yellow-300;
+}
+
+.section-title {
+  @apply text-3xl md:text-4xl font-display tracking-wide text-ganga-gold;
+}
+
+.section-subtitle {
+  @apply text-base md:text-lg text-ganga-mist/80 max-w-2xl;
+}
+
+.glow-card {
+  background: linear-gradient(135deg, rgba(21, 27, 47, 0.9), rgba(30, 58, 95, 0.9));
+  border: 1px solid rgba(246, 184, 63, 0.2);
+  box-shadow: 0 20px 50px rgba(12, 16, 31, 0.35);
+}
+
+.hero-overlay {
+  background: linear-gradient(120deg, rgba(21, 27, 47, 0.92), rgba(21, 27, 47, 0.65));
+}
+
+.badge {
+  @apply inline-flex items-center gap-2 rounded-full bg-ganga-water/50 px-4 py-1 text-sm uppercase tracking-[0.3em] text-ganga-gold;
+}
+
+button.cta {
+  @apply inline-flex items-center justify-center gap-3 rounded-full bg-ganga-gold px-8 py-3 text-base font-semibold text-ganga-dusk transition-transform hover:scale-105 hover:bg-yellow-300;
+}
+
+.floating-boat {
+  animation: floating 8s ease-in-out infinite;
+}
+
+@keyframes floating {
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+}
